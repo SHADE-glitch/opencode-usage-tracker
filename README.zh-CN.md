@@ -12,17 +12,9 @@
 
 **解决什么** —— OpenCode 为「恢复会话」而落盘，回答不了「我到底在用哪些 skill」；`ocut` 把这些数据索引进自己的库，变成面板与报表。
 
-<p align="center"><img src="docs/screenshots/dashboard.png" alt="仪表盘（演示索引）" width="900"></p>
+<p align="center"><img src="docs/screenshots/demo.gif" alt="OpenCode 记录器依次切过八个标签页，途中打开一条技能记录" width="1100"></p>
 
-<p align="center"><em><b>仪表盘</b> —— 你在 OpenCode 里真正用过什么，一个窗口看完：工具、skill、子代理、模型与每一步的成本。演示索引，不含真实机器数据。</em></p>
-
-<p align="center"><img src="docs/screenshots/demo.gif" alt="依次切换 TUI 的八个标签页" width="900"></p>
-
-<p align="center"><em><b>动图内容：</b>从仪表盘开始，依次走完工具、技能、代理、插件、MCP、Token、用量八个标签页。<b>展示的功能：</b>一份从 OpenCode 自己的数据库建起的索引，八种切法——工具与技能按名称、代理按类型、插件按归属、Token 按模型，再加一张请求日志——每个标签页各有自己的时间窗口。</em></p>
-
-<p align="center"><img src="docs/screenshots/demo-range.gif" alt="把时间范围从 30 天切到 7 天，再切到 1 天" width="900"></p>
-
-<p align="center"><em><b>动图内容：</b> 停留在仪表盘，把时间范围依次走完 30 天、7 天、1 天，每一步的 Token 与成本都重新聚合。 <b>展示的功能：</b> 一份从 OpenCode 自己的数据库建起的索引，时间窗口只属于当前标签页。</em></p>
+<p align="center"><em><b>动图内容：</b>看板从仪表盘进入，依次切过工具、技能、代理、插件、MCP、Token、用量七页；在技能页按 <code>Enter</code> 打开光标所在行，<code>Esc</code> 返回。<b>展示的功能：</b>单个索引的全景——请求与额度、token 与缓存总量、模型与工具排行，以及每个技能的调用次数、成功率与最后使用时间。画面里的索引是为录制造的合成数据。</em></p>
 
 **怎么跑** —— `./install.sh`，然后 `ocut sync`。
 

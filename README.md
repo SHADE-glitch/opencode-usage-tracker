@@ -12,17 +12,9 @@
 
 **What it solves** — OpenCode persists sessions for resuming, not for answering "which skills do I actually use?"; `ocut` indexes that data into its own database and turns it into panels and reports.
 
-<p align="center"><img src="docs/screenshots/dashboard.png" alt="The dashboard, running against a demo index" width="900"></p>
+<p align="center"><img src="docs/screenshots/demo.gif" alt="The OpenCode tracker stepping through all eight tabs, opening a skill row on the way" width="1100"></p>
 
-<p align="center"><em><b>The dashboard</b> — what you actually used in OpenCode in one window: tools, skills, subagents, models and what each step cost. Demo index, no real machine.</em></p>
-
-<p align="center"><img src="docs/screenshots/demo.gif" alt="Stepping through all eight tabs of the TUI" width="900"></p>
-
-<p align="center"><em><b>In the clip:</b> the tour starts on the Dashboard and steps through Tools, Skills, Agents, Plugins, MCP, Tokens and Usage. <b>What it shows:</b> one index built from OpenCode's own database, cut eight ways — tools and skills by name, agents by type, plugins by owner, tokens per model, and a request log — each tab with its own time window.</em></p>
-
-<p align="center"><img src="docs/screenshots/demo-range.gif" alt="Switching the time range from 30 days to 7 days and then to 1 day" width="900"></p>
-
-<p align="center"><em><b>In the clip:</b> the tour fixes on the Dashboard and walks the range selector through 30 days, 7 days and 1 day, with tokens and costs re-aggregated at each step. <b>What it shows:</b> one index built from OpenCode's own database, cut by a window that belongs to this tab alone.</em></p>
+<p align="center"><em><b>In the clip:</b> the board opens on the dashboard, then steps through Tools, Skills, Agents, Plugins, MCP, Tokens and Usage; on Skills, <code>Enter</code> opens the row it is on and <code>Esc</code> returns. <b>What it shows:</b> the window over one index — requests and credits, token and cache totals, the model and tool leaders, and each skill’s calls, pass rate and last use. The index behind it is synthetic, seeded for the clip.</em></p>
 
 **How to run** — `./install.sh`, then `ocut sync`.
 
