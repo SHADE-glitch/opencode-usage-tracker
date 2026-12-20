@@ -6,4 +6,4 @@ pytest>=9.2.0
 # log file"), so the gate commands and their output are left exactly as they were — CI
 # passes the flag on its own command line (`ci.yml`), and the serial commands in
 # MAINTENANCE.md §4 stay the record a reading comes from.
-pytest-xdist>=3.8
+pytest-xdist>=3.9.0
